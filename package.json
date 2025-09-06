@@ -1,0 +1,12 @@
+{
+    "name": "desafio-stefaniaszz-2025",
+    "version": "1.0.0",
+    "description": "Desafio Abrigo de Animais",
+    "type": "module",
+    "scripts": {
+        "test": "jest"
+    },
+    "devDependencies": {
+        "jest": "30.1.3"
+    }
+}
